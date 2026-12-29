@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0"/>
-  <title>Stock Volume Dashboard - Dec 28, 2026</title>
+  <title>Stock Volume Dashboard - Dec 29, 2026</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -111,19 +111,19 @@
       <div><h1>Volume Dashboard</h1><div class="sub">Daily Trading Volume &middot; All US Stocks &amp; S&amp;P 500</div></div>
     </div>
     <div class="hdr-right">
-      <div class="pill"><span class="pill-dot"></span>Dec 28, 2026 · Market Close</div>
+      <div class="pill"><span class="pill-dot"></span>Dec 29, 2026 · Market Close</div>
       <button class="rbtn" onclick="openRefresh()">
         <svg id="ricon" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4"/></svg>
         Refresh
       </button>
     </div>
   </div>
-  <div class="stamp-bar">&#128197; <strong>Dec 28, 2026 · 07:29 PM ET · Market Close (last session)</strong> &nbsp;&middot;&nbsp; Closed = last session close</div>
+  <div class="stamp-bar">&#128197; <strong>Dec 29, 2026 · 04:56 PM ET · Market Close (last session)</strong> &nbsp;&middot;&nbsp; Closed = last session close</div>
   <div class="metrics">
-    <div class="metric"><div class="ml">Top All-Market</div><div class="mv">NVDA</div><div class="ms">139.8M shares</div></div>
-    <div class="metric"><div class="ml">Top S&amp;P 500</div><div class="mv">NVDA</div><div class="ms">139.8M shares</div></div>
-    <div class="metric"><div class="ml">S&amp;P Total Vol</div><div class="mv">411.0M</div><div class="ms">top 10 combined</div></div>
-    <div class="metric"><div class="ml">Largest Cap</div><div class="mv">AAPL</div><div class="ms">$5.00T</div></div>
+    <div class="metric"><div class="ml">Top All-Market</div><div class="mv">NVDA</div><div class="ms">117.5M shares</div></div>
+    <div class="metric"><div class="ml">Top S&amp;P 500</div><div class="mv">NVDA</div><div class="ms">117.6M shares</div></div>
+    <div class="metric"><div class="ml">S&amp;P Total Vol</div><div class="mv">323.6M</div><div class="ms">top 10 combined</div></div>
+    <div class="metric"><div class="ml">Largest Cap</div><div class="mv">AAPL</div><div class="ms">$4.99T</div></div>
   </div>
   <div class="gl-wrap">
     <div class="gl-card gl-g"><div class="gl-head">Top Gainers</div><div id="glGain"></div></div>
@@ -182,37 +182,37 @@
   </div>
   <div class="foot">
     Live data from <a href="https://finance.yahoo.com" target="_blank">Yahoo Finance</a> via yfinance &middot;
-    Dec 28, 2026 &middot; Not financial advice &middot; Built with <a href="https://claude.ai" target="_blank">Claude AI</a>
+    Dec 29, 2026 &middot; Not financial advice &middot; Built with <a href="https://claude.ai" target="_blank">Claude AI</a>
   </div>
 </div>
 <script>
 const allStocks = [
-  { t:"NVDA", n:"NVIDIA Corporation", v:139791083, price:"$141.85", ch:0.01, cap:"$3.40T", adv:230444979, sector:"Technology" },
-  { t:"INTC", n:"Intel Corporation", v:70384115, price:"$58.44", ch:2.4, cap:"$310.61B", adv:115747178, sector:"Technology" },
-  { t:"PLUG", n:"Plug Power, Inc.", v:58332943, price:"$1.08", ch:-2.7, cap:"$1.51B", adv:58746570, sector:"Energy" },
-  { t:"SOFI", n:"SoFi Technologies, Inc.", v:44937277, price:"$13.15", ch:-1.57, cap:"$17.07B", adv:52050457, sector:"Finance" },
-  { t:"NIO", n:"NIO Inc.", v:37874721, price:"$2.54", ch:-4.51, cap:"$6.36B", adv:43582123, sector:"Auto/EV" },
-  { t:"F", n:"Ford Motor Company", v:36870025, price:"$12.55", ch:-1.57, cap:"$50.11B", adv:47000395, sector:"Auto" },
-  { t:"AAL", n:"American Airlines Group, Inc.", v:27164663, price:"$12.25", ch:-0.57, cap:"$8.12B", adv:58961204, sector:"Airlines" },
-  { t:"NFLX", n:"Netflix, Inc.", v:26473209, price:"$64.6", ch:-1.51, cap:"$265.27B", adv:41106121, sector:"Entertainment" },
-  { t:"RIVN", n:"Rivian Automotive, Inc.", v:26413419, price:"$12.71", ch:-3.35, cap:"$18.81B", adv:30155185, sector:"Auto/EV" },
-  { t:"MU", n:"Micron Technology, Inc.", v:24045217, price:"$746.26", ch:-1.83, cap:"$843.76B", adv:33324215, sector:"Technology" }
+  { t:"NVDA", n:"NVIDIA Corporation", v:117478820, price:"$139.97", ch:-1.33, cap:"$3.36T", adv:232666817, sector:"Technology" },
+  { t:"PLUG", n:"Plug Power, Inc.", v:58590744, price:"$1.08", ch:-0.46, cap:"$1.50B", adv:58847920, sector:"Energy" },
+  { t:"NIO", n:"NIO Inc.", v:58316094, price:"$2.51", ch:-1.09, cap:"$6.30B", adv:44089703, sector:"Auto/EV" },
+  { t:"INTC", n:"Intel Corporation", v:44806590, price:"$57.42", ch:-1.75, cap:"$305.27B", adv:115372476, sector:"Technology" },
+  { t:"SOFI", n:"SoFi Technologies, Inc.", v:36955595, price:"$12.79", ch:-2.74, cap:"$16.60B", adv:52266144, sector:"Finance" },
+  { t:"AAL", n:"American Airlines Group, Inc.", v:26797460, price:"$12.15", ch:-0.86, cap:"$8.05B", adv:58114666, sector:"Airlines" },
+  { t:"MU", n:"Micron Technology, Inc.", v:25426205, price:"$710.7", ch:-4.77, cap:"$803.31B", adv:33553884, sector:"Technology" },
+  { t:"NFLX", n:"Netflix, Inc.", v:22755862, price:"$63.06", ch:-2.39, cap:"$258.97B", adv:41126142, sector:"Entertainment" },
+  { t:"RIVN", n:"Rivian Automotive, Inc.", v:21842544, price:"$12.82", ch:0.9, cap:"$18.97B", adv:30392663, sector:"Auto/EV" },
+  { t:"F", n:"Ford Motor Company", v:20620889, price:"$12.52", ch:-0.24, cap:"$49.98B", adv:47090306, sector:"Auto" }
 ];
 const snpStocks = [
-  { t:"NVDA", n:"NVIDIA Corporation", v:139791083, price:"$141.85", ch:0.01, cap:"$3.40T", adv:230444979, sector:"Technology" },
-  { t:"INTC", n:"Intel Corporation", v:70384115, price:"$58.44", ch:2.4, cap:"$310.61B", adv:115747178, sector:"Technology" },
-  { t:"F", n:"Ford Motor Company", v:36870025, price:"$12.55", ch:-1.57, cap:"$50.11B", adv:47000395, sector:"Auto" },
-  { t:"AAL", n:"American Airlines Group, Inc.", v:27164663, price:"$12.25", ch:-0.57, cap:"$8.12B", adv:58961204, sector:"Airlines" },
-  { t:"NFLX", n:"Netflix, Inc.", v:26473209, price:"$64.6", ch:-1.51, cap:"$265.27B", adv:41106121, sector:"Entertainment" },
-  { t:"MU", n:"Micron Technology, Inc.", v:24045217, price:"$746.26", ch:-1.83, cap:"$843.76B", adv:33324215, sector:"Technology" },
-  { t:"AAPL", n:"Apple Inc.", v:22678170, price:"$343.76", ch:-0.55, cap:"$5.00T", adv:43951723, sector:"Technology" },
-  { t:"TSLA", n:"Tesla, Inc.", v:21754201, price:"$385.83", ch:-1.95, cap:"$1.53T", adv:35811118, sector:"Auto/EV" },
-  { t:"CSCO", n:"Cisco Systems, Inc.", v:21043686, price:"$132.2", ch:-0.77, cap:"$521.19B", adv:22916826, sector:"Technology" },
-  { t:"AMZN", n:"Amazon.com, Inc.", v:20812721, price:"$274.04", ch:-0.06, cap:"$2.96T", adv:43161317, sector:"Consumer" }
+  { t:"NVDA", n:"NVIDIA Corporation", v:117615585, price:"$139.97", ch:-1.33, cap:"$3.36T", adv:232666817, sector:"Technology" },
+  { t:"INTC", n:"Intel Corporation", v:44862352, price:"$57.43", ch:-1.73, cap:"$305.51B", adv:115372476, sector:"Technology" },
+  { t:"AAL", n:"American Airlines Group, Inc.", v:26810708, price:"$12.15", ch:-0.86, cap:"$8.05B", adv:58114666, sector:"Airlines" },
+  { t:"MU", n:"Micron Technology, Inc.", v:25463673, price:"$710.5", ch:-4.79, cap:"$804.18B", adv:33553884, sector:"Technology" },
+  { t:"NFLX", n:"Netflix, Inc.", v:22812361, price:"$63.06", ch:-2.38, cap:"$258.92B", adv:41126142, sector:"Entertainment" },
+  { t:"F", n:"Ford Motor Company", v:20644362, price:"$12.52", ch:-0.28, cap:"$49.98B", adv:47090306, sector:"Auto" },
+  { t:"UBER", n:"Uber Technologies, Inc.", v:17176214, price:"$58.97", ch:-3.11, cap:"$120.43B", adv:19065815, sector:"Technology" },
+  { t:"GOOGL", n:"Alphabet Inc.", v:16957506, price:"$285.66", ch:-1.55, cap:"$3.51T", adv:34618080, sector:"Technology" },
+  { t:"T", n:"AT&T Inc.", v:16950448, price:"$24.45", ch:-0.12, cap:"$164.74B", adv:47442490, sector:"Telecom" },
+  { t:"AAPL", n:"Apple Inc.", v:14316753, price:"$343.55", ch:-0.06, cap:"$4.99T", adv:44017193, sector:"Technology" }
 ];
-const gainers=[{t:"RIOT",n:"Riot Platforms, Inc.",ch:2.95,price:"$18.15",sector:"Crypto"},{t:"INTC",n:"Intel Corporation",ch:2.4,price:"$58.44",sector:"Technology"},{t:"SNDL",n:"SNDL Inc.",ch:1.28,price:"$1.19",sector:"Cannabis"},{t:"MARA",n:"MARA Holdings, Inc.",ch:1.02,price:"$4.95",sector:"Crypto"},{t:"AMD",n:"Advanced Micro Devices, Inc.",ch:0.63,price:"$484.13",sector:"Technology"}];
-const losers=[{t:"NIO",n:"NIO Inc.",ch:-4.51,price:"$2.54",sector:"Auto/EV"},{t:"RIVN",n:"Rivian Automotive, Inc.",ch:-3.35,price:"$12.71",sector:"Auto/EV"},{t:"AMC",n:"AMC Entertainment Holdings, Inc",ch:-3.32,price:"$3.78",sector:"Entertainment"},{t:"GME",n:"GameStop Corporation",ch:-3.24,price:"$21.5",sector:"Retail"},{t:"PLUG",n:"Plug Power, Inc.",ch:-2.7,price:"$1.08",sector:"Energy"}];
-const historyData=[{"date": "2026-12-18", "label": "Dec 18", "topAll": "NVDA", "topAllVol": 171097559, "topSnp": "NVDA", "topSnpVol": 171158695, "snpTotalVol": 469022896},{"date": "2026-12-21", "label": "Dec 21", "topAll": "NVDA", "topAllVol": 233774066, "topSnp": "NVDA", "topSnpVol": 233774066, "snpTotalVol": 640429452},{"date": "2026-12-22", "label": "Dec 22", "topAll": "NVDA", "topAllVol": 149454296, "topSnp": "NVDA", "topSnpVol": 149472989, "snpTotalVol": 372304793},{"date": "2026-12-23", "label": "Dec 23", "topAll": "NVDA", "topAllVol": 137330269, "topSnp": "NVDA", "topSnpVol": 137394248, "snpTotalVol": 309325807},{"date": "2026-12-24", "label": "Dec 24", "topAll": "NVDA", "topAllVol": 115038005, "topSnp": "NVDA", "topSnpVol": 115038005, "snpTotalVol": 281137373},{"date": "2026-12-25", "label": "Dec 25", "topAll": "NVDA", "topAllVol": 116821500, "topSnp": "NVDA", "topSnpVol": 116821500, "snpTotalVol": 285207200},{"date": "2026-12-28", "label": "Dec 28", "topAll": "NVDA", "topAllVol": 139791083, "topSnp": "NVDA", "topSnpVol": 139791083, "snpTotalVol": 411017090}];
+const gainers=[{t:"SNDL",n:"SNDL Inc.",ch:3.78,price:"$1.24",sector:"Cannabis"},{t:"RIVN",n:"Rivian Automotive, Inc.",ch:0.9,price:"$12.82",sector:"Auto/EV"},{t:"PLTR",n:"Palantir Technologies Inc.",ch:0.75,price:"$208.37",sector:"Technology"},{t:"AMC",n:"AMC Entertainment Holdings, Inc",ch:0.13,price:"$3.79",sector:"Entertainment"}];
+const losers=[{t:"MU",n:"Micron Technology, Inc.",ch:-4.77,price:"$710.7",sector:"Technology"},{t:"MARA",n:"MARA Holdings, Inc.",ch:-4.34,price:"$4.74",sector:"Crypto"},{t:"SPCE",n:"Virgin Galactic Holdings, Inc.",ch:-4.02,price:"$1.08",sector:"Aerospace"},{t:"UBER",n:"Uber Technologies, Inc.",ch:-3.11,price:"$58.97",sector:"Technology"},{t:"SOFI",n:"SoFi Technologies, Inc.",ch:-2.74,price:"$12.79",sector:"Finance"}];
+const historyData=[{"date": "2026-12-21", "label": "Dec 21", "topAll": "NVDA", "topAllVol": 233774066, "topSnp": "NVDA", "topSnpVol": 233774066, "snpTotalVol": 640429452},{"date": "2026-12-22", "label": "Dec 22", "topAll": "NVDA", "topAllVol": 149454296, "topSnp": "NVDA", "topSnpVol": 149472989, "snpTotalVol": 372304793},{"date": "2026-12-23", "label": "Dec 23", "topAll": "NVDA", "topAllVol": 137330269, "topSnp": "NVDA", "topSnpVol": 137394248, "snpTotalVol": 309325807},{"date": "2026-12-24", "label": "Dec 24", "topAll": "NVDA", "topAllVol": 115038005, "topSnp": "NVDA", "topSnpVol": 115038005, "snpTotalVol": 281137373},{"date": "2026-12-25", "label": "Dec 25", "topAll": "NVDA", "topAllVol": 116821500, "topSnp": "NVDA", "topSnpVol": 116821500, "snpTotalVol": 285207200},{"date": "2026-12-28", "label": "Dec 28", "topAll": "NVDA", "topAllVol": 139791083, "topSnp": "NVDA", "topSnpVol": 139791083, "snpTotalVol": 411017090},{"date": "2026-12-29", "label": "Dec 29", "topAll": "NVDA", "topAllVol": 117478820, "topSnp": "NVDA", "topSnpVol": 117615585, "snpTotalVol": 323609962}];
 const allColors=['#185FA5','#378ADD','#378ADD','#378ADD','#378ADD','#85B7EB','#85B7EB','#85B7EB','#85B7EB','#85B7EB'];
 const snpColors=['#0F6E56','#1D9E75','#1D9E75','#1D9E75','#1D9E75','#5DCAA5','#5DCAA5','#5DCAA5','#5DCAA5','#5DCAA5'];
 const isMobile=window.innerWidth<=600;
