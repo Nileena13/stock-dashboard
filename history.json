@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-11-16",
-      "date_label": "Nov 16",
-      "top_all": "NVDA",
-      "top_all_vol": 329959344,
-      "top_snp": "NVDA",
-      "top_snp_vol": 329959344,
-      "snp_total_vol": 776558222
-    },
-    {
       "date": "2026-11-17",
       "date_label": "Nov 17",
       "top_all": "NVDA",
@@ -269,6 +260,15 @@
       "top_snp": "NVDA",
       "top_snp_vol": 117615585,
       "snp_total_vol": 323609962
+    },
+    {
+      "date": "2026-12-30",
+      "date_label": "Dec 30",
+      "top_all": "NVDA",
+      "top_all_vol": 156153949,
+      "top_snp": "NVDA",
+      "top_snp_vol": 156153949,
+      "snp_total_vol": 424503563
     }
   ]
 }
